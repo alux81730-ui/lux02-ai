@@ -1,0 +1,6 @@
+{
+  "name": "Ethos AI - AI 교육 플랫폼",
+  "description": "인공지능 원리, 프롬프트 엔지니어링, 머신러닝 실습 및 AI 튜터와 함께하는 내추럴 톤 인터랙티브 AI 교육 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
